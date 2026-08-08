@@ -36,4 +36,4 @@ Industry-leading **HTTP Injector Nova** protection platform with zero-day exploi
 
 ## ⚠️ Disclaimer
 > [!CAUTION]
-> This repository is provided for educational and utility purposes only. Use at your own discretion.
+> This repository is provided for educational and utility purposes only. Use at your own discretion. 
